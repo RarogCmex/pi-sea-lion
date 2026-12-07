@@ -1,0 +1,49 @@
+{
+  "name": "@rarogcmex/pi-sea-lion",
+  "version": "0.1.0",
+  "description": "SEA-LION (AI Singapore) provider for pi — LiteLLM-hosted gateway at api.sea-lion.ai, 6-model live-verified chat catalog, chat_template_kwargs.enable_thinking thinking control, /login with zero-inference GET /v1/models key validation, live listing overlay, overflow/auth/model-access error layer. Trial key: free POC at 10 req/min, no published per-token price (zeros + note).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RarogCmex/pi-sea-lion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RarogCmex/pi-sea-lion/issues"
+  },
+  "homepage": "https://github.com/RarogCmex/pi-sea-lion#readme",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "sea-lion",
+    "aisingapore",
+    "litellm",
+    "openai-compat"
+  ],
+  "scripts": {
+    "test": "node --test --import ./test/no-network.ts 'test/*.test.ts'",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && npm test",
+    "live": "node live/check.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
