@@ -1,6 +1,6 @@
 {
   "name": "@rarogcmex/pi-sea-lion",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "SEA-LION (AI Singapore) provider for pi — LiteLLM-hosted gateway at api.sea-lion.ai, 6-model live-verified chat catalog, chat_template_kwargs.enable_thinking thinking control, /login with zero-inference GET /v1/models key validation, live listing overlay, overflow/auth/model-access error layer. Trial key: free POC at 10 req/min, no published per-token price (zeros + note).",
   "type": "module",
   "license": "MIT",
